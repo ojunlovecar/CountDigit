@@ -31,11 +31,6 @@ public class CountDigit
     public static long readLong(Scanner sc, String prompt) {
         while (true) {
             System.out.print(prompt);
-
-            if (!sc.hasNextLine()) {
-                throw new IllegalStateException("入力が終了しました。");
-            }
-
             String line = sc.nextLine().trim();
             try 
             {
